@@ -1,0 +1,24 @@
+# Pemilihan model dan integrasi provider
+
+## Baseline, bukan jaminan
+Pengalaman satu film 5 menit: 30 shot x 10s, P-Video Draft 720p, 24 fps, suara Indonesia Giggy, ekspor 1080p. 34 render sukses termasuk 4 retake, 1 percobaan gagal. Harga historis P-Video Draft USD 0.005/detik menghasilkan USD 1.70 untuk 340 detik sukses, bukan total tagihan. Kualitas, harga, fitur dan model dapat berubah. Verifikasi live sebelum produksi. Jangan menyatakan kualitas P-Video selalu lebih baik dari Wan/Seedance.
+
+## Creative Claw native atau hybrid
+- Cari workflow multi-shot melalui `find_workflows` dan baca `get_workflow`. Untuk film panjang/multi-lokasi gunakan proyek film (`create_film_project`/`get_film_project`/`update_film_project`) jika didukung dan diizinkan. Cek proyek lama sebelum membuat duplikat. Gunakan `list_models`, `get_model_params`, `estimate_generation` yang tersedia sebelum memanggil alat generasi. Ikuti workflow native yang dikembalikan dan setting review/auto.
+- Bila user memilih Replicate, jangan diam-diam mengganti ke Seedance atau model Creative Claw. Gunakan Creative Claw untuk proyek/manajemen aset dan alat yang memang diizinkan; periksa apakah model diminta tersedia. Panggil provider Replicate lewat connector/API resmi atau UI yang memang tersedia. Jika jalur tersebut tidak tersedia, siapkan input JSON yang terverifikasi dan laporkan blocker. Jangan mengklaim generate tanpa job.
+- Untuk media: gunakan import attachment yang didukung (`import_chatgpt_media`), URL langsung (`upload_asset`) atau upload lokal melalui `get_upload_url`, PUT resmi, `confirm_upload` setelah sukses, sesuai jenis input dan izin. Gunakan tool schema aktual. Jangan menyebarkan URL privat tanpa otorisasi.
+- Untuk job: `check_job` dengan ID yang dikembalikan; simpan hasil permanen dan asset ID. `extract_frames`, `scale_video`, `upscale_video`, `lip_sync_video`, `add_audio_to_video`, `trim_video` dapat dipakai hanya jika sesuai scope, harga dan batasnya telah diverifikasi. Bedakan resize FFmpeg dari AI upscale. Native film workflow dan editor lokal merupakan pilihan, bukan dua generasi wajib untuk shot yang sama.
+
+## Benchmark
+Bandingkan klip mentah dengan acuan, aksi, durasi, rasio dan preferensi kamera yang sama. Uji (1) gerak aktif dan kontak properti, (2) dialog satu penutur dengan pendengar diam, (3) kamera statis dan skala tubuh. Catat model/version/schema, input, hasil aktual, seed bila didukung, billing basis dan biaya. Jangan memakai hasil stabilisasi hanya pada satu kandidat. Nilai biaya per detik usable, bukan per run saja. Jika user ingin banyak gerakan, jangan mengubah tes menjadi mata berkedip saja. Satu sampel per model tidak cukup untuk klaim universal; gunakan pilot shot kritis sebelum batch.
+
+## P-Video Draft
+Periksa https://replicate.com/prunaai/p-video dan schema terkini di https://replicate.com/prunaai/p-video/api/schema . Input historis: `prompt`, `image`, `audio`, `duration`, `resolution`, `fps`, `draft`, `aspect_ratio`, `seed`, `prompt_upsampling`, `save_audio`; kirim hanya field yang ada pada schema saat ini. Jangan mengarang `camera_fixed`, negative prompt, CFG, lock wajah, last_image atau parameter lain. `draft=true`, `resolution=720p`, `fps=24`, `duration=10` adalah baseline uji historis, bukan default yang mengikat. Bila input audio menentukan durasi, pad dengan silence sesuai slot yang sudah direncanakan; ukur hasil. Cocokkan rasio gambar dan output yang benar-benar diberikan. Prompt upsampling off dapat diuji untuk kontrol lebih ketat jika tersedia. Audio bawaan dapat berguna untuk ambience; jika memakai master Giggy di edit, hindari ucapan ganda. Jangan jamin pelafalan/lip-sync Indonesia.
+
+## Wan / model lain
+Untuk Wan 2.2 5B I2V Fast, fokus gerak yang paling penting dari gambar awal dan hindari deskripsi statis berulang. Cek `num_frames`, `frames_per_second`, seed, optimize_prompt, sample_shift, go_fast hanya jika benar-benar tersedia. Hitung output dari metadata, bukan asumsi jumlah frame input. Kurangi konflik pose/objek; jika lebih banyak aksi diperlukan, split shot atau pilih model yang mampu. Negative prompt hanya jika didukung. Prompt waktu merupakan arahan semantik, bukan pengendali deterministic.
+
+## Eskalasi kualitas
+Ubah satu variabel setiap tes. Prioritaskan perbaikan keyframe, blocking, gerak tangan dan kontinuitas sebelum resolusi. Gunakan model kualitas tinggi selektif pada shot yang sulit bila budget mengizinkan. Jangan mengakali penolakan provider; reframe cerita dengan aman dan transparan jika perlu. Jangan mengganti model dengan provider lain tanpa otorisasi yang relevan.
+
+Sumber resmi untuk pemeriksaan live: https://replicate.com/docs/topics/predictions/lifecycle/ , https://replicate.com/docs/topics/billing/ , https://giggy.ai/ , workflow dan schema Creative Claw yang dikembalikan oleh koneksi aktif. Akses akun/alat tidak dijamin oleh skill ini.

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Motion Prompt Engineer"
+  short_description: "Susun prompt khusus model I2V dan audio-to-video: P-Video Draft, Wan, Seedance atau model lain; gera"

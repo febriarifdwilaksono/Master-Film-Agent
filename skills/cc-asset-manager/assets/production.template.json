@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "revision": 0,
+  "project": {
+    "id": "project-id",
+    "title": "Judul film",
+    "mode": "PLAN",
+    "language": "id-ID",
+    "fps": 24,
+    "total_frames": 7200,
+    "target_width": 1920,
+    "target_height": 1080
+  },
+  "budget": {
+    "currency": "USD",
+    "limit": null,
+    "reserved_amount": 0,
+    "price_verified_at": null,
+    "approved": false
+  },
+  "assets": [],
+  "shots": [],
+  "voice_cues": [],
+  "attempts": [],
+  "delivery": {
+    "status": "planned",
+    "artifact_asset_id": null,
+    "evidence": [],
+    "access_verified": false
+  }
+}

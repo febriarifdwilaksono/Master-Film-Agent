@@ -1,0 +1,3 @@
+interface:
+  display_name: "Master Film Agent"
+  short_description: "Produksi film AI multi-agent dari brief hingga ekspor, QC dan audit biaya."

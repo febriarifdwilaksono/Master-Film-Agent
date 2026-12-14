@@ -1,0 +1,16 @@
+{
+  "project_id": "",
+  "manifest_revision": 0,
+  "agent": "",
+  "stage": "",
+  "status": "planned",
+  "inputs_used": [],
+  "outputs": [],
+  "verified_evidence": [],
+  "estimated_cost": null,
+  "actual_cost": null,
+  "warnings": [],
+  "blockers": [],
+  "next_agent": "",
+  "next_action": ""
+}

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Voice Director Agent"
+  short_description: "Pilih dan arahkan suara bahasa Indonesia, dialog Giggy, master audio, voice cues, audio conditioning"

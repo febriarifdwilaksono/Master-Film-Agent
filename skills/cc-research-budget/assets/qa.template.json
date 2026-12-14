@@ -1,0 +1,17 @@
+{
+  "attempt_id": "S001_T01",
+  "inspection_method": "",
+  "reviewed_intervals": [],
+  "action": null,
+  "identity_anatomy": null,
+  "props_contact": null,
+  "camera_body_scale": null,
+  "continuity_light": null,
+  "dialogue_lip_sync": null,
+  "technical": null,
+  "critical_defects": [],
+  "evidence": [],
+  "verdict": "BLOCKED",
+  "repair_plan": null,
+  "limitations": []
+}

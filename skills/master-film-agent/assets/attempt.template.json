@@ -1,0 +1,16 @@
+{
+  "id": "S001_T01",
+  "shot_id": "S001",
+  "number": 1,
+  "model": "",
+  "provider": "",
+  "input_fingerprint": null,
+  "input_path": null,
+  "status": "planned",
+  "job_id": null,
+  "output_asset_id": null,
+  "estimated_cost": null,
+  "actual_cost": null,
+  "qa_verdict": "pending",
+  "qa_evidence": []
+}

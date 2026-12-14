@@ -1,0 +1,12 @@
+{
+  "id": "C001",
+  "speaker": "",
+  "text": "",
+  "start_frame": 0,
+  "end_frame_exclusive": 120,
+  "master_asset_id": null,
+  "voice_id": null,
+  "voice_model": null,
+  "spoken_language": "id-ID",
+  "delivery_mode": "on_camera"
+}

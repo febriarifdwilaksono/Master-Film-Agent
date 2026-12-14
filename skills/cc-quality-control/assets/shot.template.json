@@ -1,0 +1,21 @@
+{
+  "id": "S001",
+  "start_frame": 0,
+  "end_frame_exclusive": 240,
+  "predecessor_id": null,
+  "reference_asset_ids": [],
+  "cast_ids": [],
+  "wardrobe_ids": [],
+  "location_id": "",
+  "framing": "",
+  "camera": "locked tripod",
+  "lighting": "",
+  "atmosphere": "",
+  "starting_pose": "",
+  "ending_pose": "",
+  "props": [],
+  "action_beats": [],
+  "dialogue_cue_ids": [],
+  "acceptance_criteria": [],
+  "selected_attempt_id": null
+}

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Render Operator Agent"
+  short_description: "Jalankan render multi-shot di Creative Claw atau Replicate melalui alat resmi, preflight, batch sche"

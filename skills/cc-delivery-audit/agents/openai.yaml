@@ -1,0 +1,3 @@
+interface:
+  display_name: "Delivery & Audit Agent"
+  short_description: "Verifikasi film final, akses unduhan, metadata, file integrity, manifest, paket proyek, biaya render"
